@@ -2,6 +2,8 @@
 
 ACCI Center is a React/Vite client with an Express API and SQL Server database for certificate-registration workflows.
 
+> **BA Case Study & Portfolio:** View the full Business Analysis documentation (SRS, As-Is/To-Be swimlane workflows, 5-role RBAC matrix, ERD, wireframes, and UAT scenarios) at [ACCI BA Case Study](https://caophamhoangthai.notion.site/4241c7e5520f818ba62cc5e9f80490e0) | [Full BA Portfolio](https://caophamhoangthai.notion.site/4241c7e5520f8143ace2d3f47546f59d).
+
 ## Requirements
 
 - Node.js `22.14.x` and npm 10
